@@ -4,6 +4,9 @@ Features: RAG + RL + LoRA Fine-tuning + Metrics + Visualizations + REST API + 4 
 FIXED: Gradio chat history format + Network timeout handling
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import json
 import time
